@@ -1,0 +1,16 @@
+{
+  "name": "Ayush Trivedi — AI/ML Developer Portfolio",
+  "short_name": "Ayush Trivedi",
+  "description": "Portfolio of Ayush Trivedi — AI/ML Developer & Full-Stack Engineer",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}
